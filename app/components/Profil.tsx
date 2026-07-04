@@ -9,9 +9,9 @@ export default function Profil() {
       <Image source={profileImage} style={styles.gambarProfil} />
 
       <View style={styles.teksContainer}>
-        <Text style={styles.teksTebal}>Assyifa Nur Aulia</Text>
-        <Text>assyifanuraulia12@gmail.com</Text>
-        <Text>+62 851-9887-1051</Text>
+        <Text style={styles.teksTebal}>M. Ari Sulthan Sirajuddin</Text>
+        <Text>arislthn@gmail.com</Text>
+        <Text>+62 831 - 5927 - 9118</Text>
       </View>
     </View>
   );
